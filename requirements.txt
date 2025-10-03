@@ -1,0 +1,21 @@
+# MCP Enhanced Stock Server Dependencies
+# Core MCP framework
+mcp[cli]==1.8.1
+
+# Financial data APIs
+yfinance==0.2.61
+
+# AI/ML libraries
+google-genai==1.15.0
+
+# Configuration and environment management
+python-dotenv==1.1.0
+
+# Data processing
+pandas>=2.0.0
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+mypy>=1.0.0
